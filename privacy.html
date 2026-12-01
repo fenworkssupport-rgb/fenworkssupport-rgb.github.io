@@ -21,7 +21,7 @@
 <div class="wrap">
   <p><a href="index.html">← RE:GENESIS Phoenix トップへ</a></p>
   <h1>プライバシーポリシー / Privacy Policy</h1>
-  <p class="meta">最終更新日 / Last updated：2026年11月25日<br>
+  <p class="meta">最終更新日 / Last updated：2026年11月30日<br>
   運営者 / Operator：Fen Works<br>
   連絡先 / Contact：fenworks.support@gmail.com</p>
   <p class="note">※法律相談ではなく、設計書 v1.2 の決定事項を文章化したものです。</p>
@@ -51,14 +51,18 @@
   <h3>4. 通知</h3>
   <p>見守りチェックの通知は端末内で完結するローカル通知のみです。通知の文面に習慣の具体名は表示しません。なお、iCloud 同期の合図として Apple のプッシュ基盤（APNs）によるサイレントプッシュを受け取る場合がありますが、これに記録の内容が含まれることはありません。</p>
 
-  <h3>5. 監視モード・プロ（Premium / v2 の機能）</h3>
+  <h3>5. 監視モード Pro（Premium）</h3>
   <ul>
-    <li>画面判定は端末内で行い、30秒に1フレームだけ取り込んで判定し、画像はその場で破棄します。画像・画面内容・URL は保存も送信もしません。記録するのは検知時刻のみです。</li>
+    <li>画面判定は端末内で行います。監視中は約20秒に1回、画面フレームを縮小して判定し、画像はその場で破棄します。画像・画面内容・URL は保存も送信もしません。記録するのは検知した時刻のみです。</li>
     <li>判定はユーザーが手動で開始するブロードキャストでのみ行います。アプリが勝手に画面を見ることはありません。放送中は録画中マークが常に表示されます。</li>
+    <li>判定には iOS の「センシティブなコンテンツの警告」の仕組みを使います。この端末設定が有効でない場合、判定は行われません。</li>
   </ul>
 
-  <h3>6. DNS ブロック（Premium / v2 の機能）</h3>
-  <p>DNS ブロックは、CleanBrowsing Family または Cloudflare for Families（1.1.1.3）の暗号化 DNS（DoH）へ接続します。自社で DNS サーバーを持たず、DNS ログも保持しません。ただし DNS の問い合わせ自体は選択した外部リゾルバへ届くため、その取り扱いは各リゾルバのポリシーに従います。DNS はドメイン単位のブロックであり、SNS 等の中の投稿までは止められません。</p>
+  <h3>5-2. スクリーンタイム金庫（Premium）</h3>
+  <p>金庫はランダムな4桁のコードを生成し、端末内の Keychain にのみ保存します。コードは iCloud 同期・バックアップ・JSON 書き出しの対象外で、外部へ送信されることはありません。取り出し可能になった時刻などの金庫の状態も端末内にのみ保存されます。</p>
+
+  <h3>6. DNS ブロック（Premium / 提供予定・現在は未提供）</h3>
+  <p>この機能は現在提供しておらず、将来のアップデートで提供予定です。提供時は、CleanBrowsing Family または Cloudflare for Families（1.1.1.3）の暗号化 DNS（DoH）へ接続します。自社で DNS サーバーを持たず、DNS ログも保持しません。ただし DNS の問い合わせ自体は選択した外部リゾルバへ届くため、その取り扱いは各リゾルバのポリシーに従います。DNS はドメイン単位のブロックであり、SNS 等の中の投稿までは止められません。</p>
 
   <h3>7. バックアップ（JSON 書き出し／読み込み）</h3>
   <p>バックアップはユーザーが設定画面から自分で書き出す場合にのみ作成され、共有シートでユーザーが選んだ場所へ保存されます。読み込みは端末内のデータを置き換えます。自動でクラウドへ送信されることはありません（iPhone 標準の引き継ぎ・バックアップは iOS の仕組みに従います）。</p>
@@ -102,14 +106,18 @@
   <h3>4. Notifications</h3>
   <p>Watch check-ins use local notifications only, generated on your device. Notification text never names the specific habit. The App may receive silent pushes via Apple's push service (APNs) purely as a signal to trigger iCloud sync; these never contain any of your record data.</p>
 
-  <h3>5. Monitoring Mode Pro (Premium / v2 feature)</h3>
+  <h3>5. Monitor Pro (Premium)</h3>
   <ul>
-    <li>Screen checks run on-device: one frame every 30 seconds is analysed and discarded immediately. Images, screen content, and URLs are never saved or sent. Only the detection time is recorded.</li>
+    <li>Screen checks run on-device. During monitoring, one screen frame is captured about every 20 seconds, downscaled, analysed, and discarded immediately. Images, screen content, and URLs are never saved or sent. Only the detection time is recorded.</li>
     <li>Checks run only while a broadcast the user started manually is active. The App never watches the screen on its own. A recording indicator is shown at all times during a broadcast.</li>
+    <li>Checks use iOS's Sensitive Content Warning system. If that device setting is not enabled, no checking takes place.</li>
   </ul>
 
-  <h3>6. DNS blocking (Premium / v2 feature)</h3>
-  <p>DNS blocking connects to an encrypted DNS (DoH) resolver — CleanBrowsing Family or Cloudflare for Families (1.1.1.3). We operate no DNS server of our own and keep no DNS logs. DNS queries themselves do reach the chosen external resolver, so they are handled under that resolver's policy. DNS blocking works per domain and cannot stop posts inside social apps.</p>
+  <h3>5-2. Screen Time Vault (Premium)</h3>
+  <p>The Vault generates a random 4-digit code and stores it only in the device's Keychain. The code is excluded from iCloud sync, backups, and JSON export, and is never sent anywhere. Vault state, such as when the code becomes available, is also stored only on the device.</p>
+
+  <h3>6. DNS blocking (Premium / planned — not yet available)</h3>
+  <p>This feature is not yet available and is planned for a future update. When available, DNS blocking will connect to an encrypted DNS (DoH) resolver — CleanBrowsing Family or Cloudflare for Families (1.1.1.3). We operate no DNS server of our own and keep no DNS logs. DNS queries themselves do reach the chosen external resolver, so they are handled under that resolver's policy. DNS blocking works per domain and cannot stop posts inside social apps.</p>
 
   <h3>7. Backup (JSON export / import)</h3>
   <p>A backup is created only when you export it yourself from Settings, and it is saved wherever you choose in the share sheet. Importing replaces the data on your device. Nothing is sent to the cloud automatically (standard iPhone transfer / backup follows iOS behaviour).</p>
