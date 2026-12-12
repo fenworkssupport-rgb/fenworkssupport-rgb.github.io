@@ -21,7 +21,7 @@
 <div class="wrap">
   <p><a href="index.html">← RE:GENESIS Phoenix トップへ</a></p>
   <h1>プライバシーポリシー / Privacy Policy</h1>
-  <p class="meta">最終更新日 / Last updated：2026年11月30日<br>
+  <p class="meta">最終更新日 / Last updated：2026年12月12日<br>
   運営者 / Operator：Fen Works<br>
   連絡先 / Contact：fenworks.support@gmail.com</p>
   <p class="note">※法律相談ではなく、設計書 v1.2 の決定事項を文章化したものです。</p>
@@ -61,8 +61,8 @@
   <h3>5-2. スクリーンタイム金庫（Premium）</h3>
   <p>金庫はランダムな4桁のコードを生成し、端末内の Keychain にのみ保存します。コードは iCloud 同期・バックアップ・JSON 書き出しの対象外で、外部へ送信されることはありません。取り出し可能になった時刻などの金庫の状態も端末内にのみ保存されます。</p>
 
-  <h3>6. DNS ブロック（Premium / 提供予定・現在は未提供）</h3>
-  <p>この機能は現在提供しておらず、将来のアップデートで提供予定です。提供時は、CleanBrowsing Family または Cloudflare for Families（1.1.1.3）の暗号化 DNS（DoH）へ接続します。自社で DNS サーバーを持たず、DNS ログも保持しません。ただし DNS の問い合わせ自体は選択した外部リゾルバへ届くため、その取り扱いは各リゾルバのポリシーに従います。DNS はドメイン単位のブロックであり、SNS 等の中の投稿までは止められません。</p>
+  <h3>6. DNS ブロック（Premium）</h3>
+  <p>DNS ブロックを有効にすると、端末の DNS 問い合わせは CleanBrowsing Family（家族向けフィルタリング DNS サービス）の暗号化 DNS（DoH）経由で行われます。自社で DNS サーバーを持たず、本アプリが DNS 問い合わせの内容を受け取ることも、DNS ログを保持することもありません。ただし DNS の問い合わせ自体は CleanBrowsing へ届くため、その取り扱いは同サービスのポリシーに従います。無効化はアプリまたは iOS の設定からいつでも行えます。DNS はドメイン単位のブロックであり、SNS 等の中の投稿までは止められません。</p>
 
   <h3>7. バックアップ（JSON 書き出し／読み込み）</h3>
   <p>バックアップはユーザーが設定画面から自分で書き出す場合にのみ作成され、共有シートでユーザーが選んだ場所へ保存されます。読み込みは端末内のデータを置き換えます。自動でクラウドへ送信されることはありません（iPhone 標準の引き継ぎ・バックアップは iOS の仕組みに従います）。</p>
@@ -116,8 +116,8 @@
   <h3>5-2. Screen Time Vault (Premium)</h3>
   <p>The Vault generates a random 4-digit code and stores it only in the device's Keychain. The code is excluded from iCloud sync, backups, and JSON export, and is never sent anywhere. Vault state, such as when the code becomes available, is also stored only on the device.</p>
 
-  <h3>6. DNS blocking (Premium / planned — not yet available)</h3>
-  <p>This feature is not yet available and is planned for a future update. When available, DNS blocking will connect to an encrypted DNS (DoH) resolver — CleanBrowsing Family or Cloudflare for Families (1.1.1.3). We operate no DNS server of our own and keep no DNS logs. DNS queries themselves do reach the chosen external resolver, so they are handled under that resolver's policy. DNS blocking works per domain and cannot stop posts inside social apps.</p>
+  <h3>6. DNS blocking (Premium)</h3>
+  <p>When DNS blocking is enabled, your device's DNS queries are handled through the encrypted DNS (DoH) of CleanBrowsing Family, a family-filtering DNS service. We operate no DNS server of our own; this app never receives the contents of your DNS queries, and we keep no DNS logs. DNS queries themselves do reach CleanBrowsing, so they are handled under that service's policy. You can turn it off anytime in the app or in iOS Settings. DNS blocking works per domain and cannot stop posts inside social apps.</p>
 
   <h3>7. Backup (JSON export / import)</h3>
   <p>A backup is created only when you export it yourself from Settings, and it is saved wherever you choose in the share sheet. Importing replaces the data on your device. Nothing is sent to the cloud automatically (standard iPhone transfer / backup follows iOS behaviour).</p>
