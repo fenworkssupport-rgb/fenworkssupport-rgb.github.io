@@ -1,0 +1,41 @@
+.watch{margin-block:36px 44px;scroll-margin-top:1.3rem;container-type:inline-size}
+.watch-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;column-gap:5%;padding:clamp(20px,4cqw,50px);border-radius:26px;border:1px solid #493b2d;background:radial-gradient(ellipse at 77% 26%,#3b2d2359,transparent 56%),linear-gradient(140deg,#211b16,#171413 69%);box-shadow:0 16px 40px #06040622}
+.watch-menu{min-width:0}
+.watch .watch-heading{font-weight:730;font-size:clamp(22px,3.2cqw,36px);color:var(--text);line-height:1.35;letter-spacing:-.025em;margin:12px 0 10px;text-wrap:balance}
+.watch p{margin:0}
+.watch .watch-note{color:var(--soft);line-height:1.7;font-size:clamp(14px,1.55cqw,17px)}
+.watch .watch-dev{display:inline-flex;gap:3px;margin:20px 0;padding:4px;background:#0f0d0c;border:1px solid #493c31;border-radius:30px}
+.watch-dev[hidden],.watch-cover[hidden]{display:none}
+.watch button{font:inherit;color:inherit;cursor:pointer;border:none}
+.watch-dev button{background:none;border-radius:24px;font-size:15px;padding:6px 26px;font-weight:650;min-height:40px}
+.watch-dev [aria-pressed=true]{background:#ffcd78;color:#241700}
+.watch button:focus-visible,.watch a:focus-visible,.watch video:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.watch-choices{display:grid;border-top:1px solid #504238}
+.watch-item{display:grid;grid-template-columns:24px minmax(0,1fr) auto;align-items:center;gap:12px;color:#f1e8dc;padding:17px 5px;border-bottom:1px solid #504238;text-decoration:none;line-height:1.5;font-size:clamp(15px,1.56cqw,18px);font-weight:640}
+.watch-item::before{content:"";border:1px solid #857361;width:19px;height:19px;border-radius:50%;background:linear-gradient(currentColor,currentColor) center / 0 0 no-repeat}
+.watch-item:hover,.watch-item[aria-current=true]{text-decoration:none;color:var(--gold)}
+.watch-item[aria-current=true]::before{border-color:var(--gold);background:#ffca6c;box-shadow:inset 0 0 0 4px #2b2017}
+.watch time{font-size:14px;font-weight:500;letter-spacing:.03em;font-variant-numeric:tabular-nums}
+.watch-media{min-width:0;display:grid;align-content:center;justify-items:center;gap:14px}
+.watch-unit{position:relative;max-width:100%;width:clamp(240px,26cqw,302px);aspect-ratio:6/13;border-radius:18px;background:#080710;box-shadow:0 0 0 1px #66533d,0 18px 56px #0009}
+.watch[data-device=iPad] .watch-unit{width:min(100%,462px);aspect-ratio:3/4}
+.watch video{display:block;width:100%;height:100%;position:absolute;inset:0;border-radius:inherit;object-fit:contain}
+.watch .watch-cover{position:absolute;inset:0;width:100%;display:flex;align-items:center;justify-content:center;border-radius:inherit;background:linear-gradient(transparent 30%,#06030b52 50%,transparent 70%);padding:0}
+.watch .watch-cover[hidden]{display:none}
+.watch-cover span{display:flex;align-items:center;gap:10px;background:#ffcf7d;color:#211507;font-size:15px;font-weight:760;border-radius:40px;line-height:1;padding:15px 22px;box-shadow:0 5px 22px #0008}
+.watch-cover span::before{content:"";width:0;height:0;border-left:12px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.watch-cover:hover span{background:#ffe4af}
+.watch-open{position:relative;line-height:1.6;font-size:14px}
+.watch .watch-extra{margin:18px 0 0;font-size:14px;line-height:1.7;color:var(--soft)}
+@container(max-width:690px){
+.watch-grid{grid-template-columns:minmax(0,1fr);gap:26px;padding:20px 16px 24px}
+.watch-dev button{min-height:38px;padding:6px 22px}
+.watch .watch-dev{margin:14px 0}
+.watch-choices{grid-template-columns:1fr 1fr;gap:8px;border:none}
+.watch-item{display:flex;align-items:start;flex-direction:column;justify-content:space-between;gap:5px;border:1px solid #554636;border-radius:12px;padding:11px;font-size:14px}
+.watch-item[aria-current=true]{border-color:var(--gold);background:#ffca6c0e}
+.watch-item::before{display:none}.watch-item time{font-size:13px}
+.watch-unit{width:min(100%,268px,30vh)}
+.watch .watch-extra{font-size:13px}
+}
+article .watch h2.watch-heading{padding:0;border:0}.watch .kicker{color:var(--gold)}
