@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Monitor Mode Pro and app limits work | RE:GENESIS Phoenix</title>
+<meta name="description" content="Start on-device image checks, receive alerts and explore how linked app limits and cooldowns work in the development build.">
+<link rel="canonical" href="https://fenworkssupport-rgb.github.io/en/guides/pro/">
+<link rel="alternate" hreflang="ja" href="https://fenworkssupport-rgb.github.io/guides/pro/">
+<link rel="alternate" hreflang="en" href="https://fenworkssupport-rgb.github.io/en/guides/pro/">
+<link rel="alternate" hreflang="x-default" href="https://fenworkssupport-rgb.github.io/guides/pro/">
+<link rel="icon" type="image/png" href="/images/icon.png">
+<link rel="apple-touch-icon" href="/images/icon.png">
+<meta name="apple-itunes-app" content="app-id=6838151033">
+<meta name="theme-color" content="#100e0d">
+<meta property="og:site_name" content="RE:GENESIS Phoenix">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://fenworkssupport-rgb.github.io/en/guides/pro/">
+<meta property="og:title" content="How Monitor Mode Pro and app limits work | RE:GENESIS Phoenix">
+<meta property="og:description" content="Start on-device image checks, receive alerts and explore how linked app limits and cooldowns work in the development build.">
+<meta property="og:image" content="https://fenworkssupport-rgb.github.io/images/fen-lookout.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Fen keeping watch beneath the northern lights">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://fenworkssupport-rgb.github.io/en/guides/pro/",
+  "name": "How Monitor Mode Pro and app limits work | RE:GENESIS Phoenix",
+  "description": "Start on-device image checks, receive alerts and explore how linked app limits and cooldowns work in the development build.",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://fenworkssupport-rgb.github.io/",
+    "name": "RE:GENESIS Phoenix"
+  },
+  "about": {
+    "@type": "MobileApplication",
+    "name": "RE:GENESIS Phoenix",
+    "operatingSystem": "iOS, iPadOS",
+    "applicationCategory": "HealthApplication",
+    "installUrl": "https://apps.apple.com/app/re-genesis-phoenix/id6838151033",
+    "image": "https://fenworkssupport-rgb.github.io/images/icon.png"
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "RE:GENESIS Phoenix",
+        "item": "https://fenworkssupport-rgb.github.io/en/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "How Monitor Mode Pro and app limits work",
+        "item": "https://fenworkssupport-rgb.github.io/en/guides/pro/"
+      }
+    ]
+  }
+}</script>
+</head>
+<body>
+<header><nav class="shell" aria-label="Main">
+<a class="mark" href="/en/"><img src="/images/icon.png" width="42" height="42" alt=""><span>RE:GENESIS <span>Phoenix</span></span></a>
+<div class="links"><a href="/en/#guides">Guides</a><a href="/en/#features">Features</a><a href="#support">Support</a>
+<a class="lang" href="/guides/pro/" lang="ja">日本語</a></div>
+</nav></header>
+<main>
+<div class="shell"><article><a href="/en/#guides">← All guides</a><h1>How Monitor Mode Pro and app limits work</h1><p>Use DNS blocking to restrict access to sites on the filter’s list. For unexpected images in social feeds, Monitor Mode Pro can alert you when it flags content on screen.</p>
+<h2>Start Monitor Mode Pro</h2><p>Requires Premium in version 1.1.2.</p>
+<ol><li>Enable Sensitive Content Warning in device settings if prompted.</li><li>In RE:GENESIS, open Settings and choose Monitor Mode Pro. Allow notifications to receive alerts.</li><li>Tap Start and confirm screen sharing. The device checks images locally. If screen sharing ends, for example when you lock your screen, start it again manually.</li></ol>
+<h2>Pause apps after a detection</h2><aside><strong>Development preview</strong><p>Linked limits are in development and unavailable in version 1.1.2. Settings may change.</p></aside>
+<p>Choose to link app limits in Monitor Mode Pro. Grant Screen Time access, then select the apps to limit. You can also restrict all eligible apps except those you allow. Make sure you can still use your communication and authentication apps.</p>
+<h2>Which apps are paused and for how long?</h2><p>Suppose you link a social app and a browser. A detection in the social app pauses both apps in the protected area, normally for ten seconds. Monitoring continues.</p>
+<p>With cooldown enabled, repeated detections in a 30-minute window increase the pause to five minutes at the third detection, 15 minutes at the fifth and 60 minutes at the eighth. The time must elapse and monitoring must return a safe result before access resumes.</p>
+<p>Stopping screen sharing while limits are linked restricts the linked apps in the protected area. Choose alerts only if you do not want app limits.</p>
+<h2>Limits and privacy</h2><p>Checks happen after content appears. Images may be missed or flagged by mistake. If you enable detection previews in the development build, one reduced copy of the whole screen, including any visible notifications, is stored locally and automatically deleted two minutes after detection.</p>
+ <a class="store" href="https://apps.apple.com/app/re-genesis-phoenix/id6838151033">View on the App Store <span class="arrow" aria-hidden="true">↗</span></a><p class="small">Free with in-app purchases</p><h2>Related guides</h2><a class="guide" href="/en/guides/dns/"><span><b>How to block websites on iPhone and iPad</b><span class="small">Set up, check and turn off DNS blocking.</span></span><span class="arrow" aria-hidden="true">→</span></a><a class="guide" href="/en/guides/streak/"><span><b>How to track a daily streak</b><span class="small">Your first check-in and your first weekly review.</span></span><span class="arrow" aria-hidden="true">→</span></a></article></div>
+</main>
+<footer id="support"><div class="shell">
+<div class="bar"><strong>Support</strong><a href="mailto:fenworks.support@gmail.com">fenworks.support@gmail.com</a><a href="/privacy.html">Privacy policy</a><span>© Fen Works</span></div>
+<p>This app supports personal habits and tracking. It does not provide medical diagnosis or treatment.</p>
+</div></footer>
+</body></html>
