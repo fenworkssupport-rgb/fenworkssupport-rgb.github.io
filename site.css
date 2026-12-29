@@ -105,3 +105,24 @@ article .scene{width:100%;border-radius:16px;margin:15px 0 20px}
 .protection-shots img{transition:transform .18s ease}.protection-shots a:hover img{transform:translateY(-3px)}
 @media(min-width:741px){.hero .tease{max-width:47%}.hero .shell{padding-top:42px;padding-bottom:52px}}
 @media(prefers-reduced-motion:reduce){.protection-shots a:hover img{transform:none}}
+
+/* Detection previews on the homepage and Monitor Mode Pro guide */
+#detection{scroll-margin-top:24px}
+.protection-shots #detection img{border-radius:6% / 2.8%}
+.protection-shots figcaption a{width:fit-content;margin-top:8px}
+@media(min-width:741px){
+  .protection-shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 6%}
+  .protection-shots img{width:min(85%,248px)}
+}
+@media(min-width:951px){
+  .protection-shots{grid-template-columns:repeat(4,minmax(0,1fr));gap:3%}
+  .protection-shots img{width:min(94%,250px)}
+}
+.review-pair{display:grid;grid-template-columns:minmax(0,.614fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);max-width:720px;margin:24px auto;text-align:center}
+.review-pair a{display:block}
+.review-pair img{width:100%;margin-bottom:10px;border-radius:14px;border:1px solid #50483e}
+@media(max-width:540px){
+  .review-pair{grid-template-columns:1fr;justify-items:center;gap:26px}
+  .review-pair figure{max-width:350px}
+  .review-pair figure:first-child{max-width:246px}
+}
