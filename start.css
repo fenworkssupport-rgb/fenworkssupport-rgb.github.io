@@ -62,3 +62,16 @@
  .reading b{font-size:36px}
  .download{padding-top:18px}
 }
+
+/* Japanese story landing page */
+.story-invite{display:grid;grid-template-columns:minmax(230px,36%) 1fr;align-items:center;gap:5%;padding-block:48px;border-bottom:1px solid var(--line);text-decoration:none}
+.story-invite img{border-radius:14px;aspect-ratio:1.65;object-fit:cover}
+.story-invite b{display:block;margin:12px 0 10px;color:var(--text);font:700 clamp(23px,2.3vw,35px)/1.5 "Hiragino Mincho ProN","Yu Mincho",serif;font-feature-settings:"palt"}
+.story-invite .small{display:block;max-width:34em;font-size:15px}
+.story-next{display:inline-block;margin-top:14px;font-size:15px;font-weight:650}
+.story-invite:hover{text-decoration:none}
+.story-invite:hover .story-next{text-decoration:underline}
+@media(max-width:740px){
+  .story-invite{grid-template-columns:1fr;gap:22px;padding-block:34px}
+  .story-invite img{width:100%;max-height:290px;object-position:64% 46%}
+}
