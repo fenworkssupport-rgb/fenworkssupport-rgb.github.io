@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Fen Works</title>
+</head><body>
+<script>
+(() => {
+  'use strict';
+  if (parent === window || location.origin !== 'https://fenworkssupport-rgb.github.io') return;
+  const id = 'G-HHNT06MPYP';
+  const sources = ['home','guide','language','search','social','shared','referral','unknown'];
+  let active = '';
+  window.dataLayer = [];
+  function tag() { window.dataLayer.push(arguments); }
+  window.addEventListener('message', e => {
+    if (e.source !== parent || e.origin !== location.origin || !e.data) return;
+    const {kind, lang, source} = e.data;
+    if (!['ja','en'].includes(lang) || !sources.includes(source)) return;
+    if (kind === 'store' && active === lang) {
+      tag('event', 'lp_'+lang+'_store', {send_to:id});
+      return;
+    }
+    if (kind !== 'view' || active) return;
+    active = lang;
+    const place = location.origin + (lang === 'en' ? '/en/first-step/' : '/first-step/');
+    tag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_personalization:'denied',ad_user_data:'denied'});
+    tag('set','ads_data_redaction',true);
+    const options = {
+      send_page_view:false, page_location:place, page_title:'Phoenix LP '+lang,
+      page_referrer:'', ignore_referrer:true, allow_google_signals:false,
+      allow_ad_personalization_signals:false, cookie_domain:'none', cookie_prefix:'fenlp',
+      cookie_flags:'SameSite=Lax;Secure', cookie_expires:7776000, cookie_update:false
+    };
+    tag('set', options);
+    tag('js', new Date());
+    tag('config',id,options);
+    tag('event','page_view',{send_to:id});
+    tag('event','lp_'+lang+'_view',{send_to:id});
+    tag('event','lp_'+lang+'_via_'+source,{send_to:id});
+    const js=document.createElement('script');
+    js.async=true;
+    js.referrerPolicy='no-referrer';
+    js.src='https://www.googletagmanager.com/gtag/js?id='+id;
+    document.head.append(js);
+  });
+  parent.postMessage('fenlp-ready',location.origin);
+})();
+</script></body></html>

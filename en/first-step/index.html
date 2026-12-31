@@ -50,6 +50,8 @@
   }
 }
 </script>
+<link rel="stylesheet" href="/first-step/metrics.css">
+<script defer src="/first-step/metrics.js"></script>
 </head>
 <body>
 <header><nav aria-label="Main navigation" class="wrap">
@@ -142,7 +144,11 @@ Next time the urge hits, tap the red <strong>SOS</strong> button before you sear
 <details><summary>How can I keep my screen and my notes private?</summary><p>Monitor Mode Pro analyzes images on your device. You can lock the app with Face ID to protect your notes. See our <a href="/privacy.html#en">privacy policy</a> for details on iCloud sync and DNS filtering.</p></details>
 </section>
 </main>
-<footer><div class="wrap"><div class="footlinks"><a href="/en/">RE:GENESIS Phoenix home</a><a href="/privacy.html#en">Privacy</a><a href="/en/#support">Support</a><a href="/first-step/" lang="ja" hreflang="ja">日本語</a><span>© Fen Works</span></div><p>RE:GENESIS Phoenix helps you track daily habits. It does not provide medical diagnosis or treatment.</p></div></footer>
+<footer><div class="wrap"><div class="footlinks"><a href="/en/">RE:GENESIS Phoenix home</a><a href="/privacy.html#en">Privacy</a><a href="/en/#support">Support</a><a href="/first-step/" lang="ja" hreflang="ja">日本語</a><button id="lp-settings" type="button" aria-controls="lp-notice" hidden>Analytics settings</button><span>© Fen Works</span></div><p>RE:GENESIS Phoenix helps you track daily habits. It does not provide medical diagnosis or treatment.</p></div></footer>
+<aside id="lp-notice" aria-label="Analytics settings" hidden>
+<div class="wrap"><p>Allow Google Analytics cookies to measure visits, traffic sources and App Store clicks? Your goals and answers stay private. <a href="/privacy.html#web-en">Details</a></p>
+<div class="options"><button type="button" data-choice="no">Decline</button><button type="button" data-choice="yes">Allow</button></div></div>
+</aside>
 <script>
 const radios = document.querySelectorAll('.choices input');
 function updateRule() {

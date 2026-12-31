@@ -1,0 +1,23 @@
+#lp-notice[hidden],#lp-settings[hidden]{display:none}
+#lp-settings,#lp-notice button{font:inherit;color:inherit;cursor:pointer;background:none}
+#lp-settings{border:0;padding:0}
+#lp-settings:hover{text-decoration:underline}
+#lp-notice{position:fixed;inset:auto 0 0;z-index:8;background:#181715;color:#fff4e3;border-top:1px solid #53483e;box-shadow:0 -6px 24px #0003;font-size:14px;line-height:1.55;padding:16px 0 max(16px,env(safe-area-inset-bottom));max-height:45svh;overflow-y:auto}
+#lp-notice .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between}
+#lp-notice a{color:#ff987e;text-decoration:underline;text-underline-offset:3px}
+#lp-notice .options{display:flex;gap:10px;flex:none}
+#lp-notice button{border:1px solid #a69382;border-radius:4px;min-width:112px;min-height:42px;padding:6px 15px;font-weight:650}
+#lp-notice button:hover{background:#393430}
+body:has(#lp-notice:not([hidden])) footer{padding-bottom:calc(145px + env(safe-area-inset-bottom))}
+@media(max-width:815px){
+ #lp-notice{font-size:13px;padding-top:12px;padding-bottom:max(12px,env(safe-area-inset-bottom))}
+ #lp-notice .wrap{display:block}
+ #lp-notice .options{margin-top:10px}
+ #lp-notice button{flex:1;min-height:44px}
+ body:has(#lp-notice:not([hidden])) footer{padding-bottom:calc(210px + env(safe-area-inset-bottom))}
+}
+/* Keep the store links usable when there is little vertical space. */
+@media(max-height:790px),(max-width:665px) and (max-height:940px) and (min-width:440px){
+ #lp-notice{position:relative;max-height:none;box-shadow:none}
+ body:has(#lp-notice:not([hidden])) footer{padding-bottom:max(36px,env(safe-area-inset-bottom))}
+}

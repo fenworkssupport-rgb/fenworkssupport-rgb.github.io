@@ -49,6 +49,8 @@
   }
 }
 </script>
+<link rel="stylesheet" href="/first-step/metrics.css">
+<script defer src="/first-step/metrics.js"></script>
 </head>
 <body>
 <header><nav aria-label="ページ内メニュー" class="wrap"><a class="brand" href="/"><img alt="" height="40" src="/images/icon.png" width="40"/><span>RE:GENESIS <i>Phoenix</i></span></a>
@@ -127,7 +129,11 @@
 <details><summary>記録や画面を誰かに見られませんか？</summary><p>監視モード Proの画像判定は端末内で行います。記録の保護にはFace IDロックも使えます。iCloud同期やDNSの仕組みは<a href="/privacy.html">プライバシーポリシー</a>をご確認ください。</p></details>
 </section>
 </main>
-<footer><div class="wrap"><div class="footlinks"><a href="/">RE:GENESIS Phoenix 公式トップ</a><a href="/privacy.html">プライバシーポリシー</a><a href="/#support">サポート</a><a href="/en/first-step/" lang="en" hreflang="en">English</a><span>© Fen Works</span></div><p>RE:GENESIS Phoenixは日々の記録と習慣づくりを支援します。医療上の診断や治療を目的としていません。</p></div></footer>
+<footer><div class="wrap"><div class="footlinks"><a href="/">RE:GENESIS Phoenix 公式トップ</a><a href="/privacy.html">プライバシーポリシー</a><a href="/#support">サポート</a><a href="/en/first-step/" lang="en" hreflang="en">English</a><button id="lp-settings" type="button" aria-controls="lp-notice" hidden>アクセス解析の設定</button><span>© Fen Works</span></div><p>RE:GENESIS Phoenixは日々の記録と習慣づくりを支援します。医療上の診断や治療を目的としていません。</p></div></footer>
+<aside id="lp-notice" aria-label="アクセス解析の設定" hidden>
+<div class="wrap"><p>Google AnalyticsのCookieで訪問数・流入元・App Storeへの移動を集計してもよいですか？ 目標や回答は送りません。<a href="/privacy.html#web">詳細</a></p>
+<div class="options"><button type="button" data-choice="no">許可しない</button><button type="button" data-choice="yes">許可する</button></div></div>
+</aside>
 <script>
 const radios = document.querySelectorAll('.choices input');
 function updateRule() {
