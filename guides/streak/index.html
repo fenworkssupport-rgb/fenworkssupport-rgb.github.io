@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>禁欲日数の記録を続けるコツ | RE:GENESIS Phoenix</title>
-<meta name="description" content="禁欲カウンターで毎日の衝動を0〜10で記録し、1週間を振り返る方法。チェックインのメモ例と、SOS呼吸タイマーの使い方を紹介します。">
+<title>禁欲カウンター｜今日で何日目？ | RE:GENESIS Phoenix</title>
+<meta name="description" content="開始日から今日で何日目か、次の目標まであと何日かをWebで無料計算。登録不要。禁欲や習慣の記録を続けるコツも紹介します。">
 <link rel="canonical" href="https://fenworkssupport-rgb.github.io/guides/streak/">
 <link rel="alternate" hreflang="ja" href="https://fenworkssupport-rgb.github.io/guides/streak/">
 <link rel="alternate" hreflang="en" href="https://fenworkssupport-rgb.github.io/en/guides/streak/">
@@ -17,20 +17,20 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:url" content="https://fenworkssupport-rgb.github.io/guides/streak/">
-<meta property="og:title" content="禁欲日数の記録を続けるコツ | RE:GENESIS Phoenix">
-<meta property="og:description" content="禁欲カウンターで毎日の衝動を0〜10で記録し、1週間を振り返る方法。チェックインのメモ例と、SOS呼吸タイマーの使い方を紹介します。">
-<meta property="og:image" content="https://fenworkssupport-rgb.github.io/images/fen-lake.jpg">
+<meta property="og:title" content="禁欲カウンター｜今日で何日目？ | RE:GENESIS Phoenix">
+<meta property="og:description" content="開始日から今日で何日目か、次の目標まであと何日かをWebで無料計算。登録不要。禁欲や習慣の記録を続けるコツも紹介します。">
+<meta property="og:image" content="https://fenworkssupport-rgb.github.io/images/fen-hourglass.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
-<meta property="og:image:alt" content="月明かりの湖畔で深呼吸するフェン">
+<meta property="og:image:alt" content="フェンと砂時計">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/site.css">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "WebPage",
   "url": "https://fenworkssupport-rgb.github.io/guides/streak/",
-  "name": "禁欲日数の記録を続けるコツ | RE:GENESIS Phoenix",
-  "description": "禁欲カウンターで毎日の衝動を0〜10で記録し、1週間を振り返る方法。チェックインのメモ例と、SOS呼吸タイマーの使い方を紹介します。",
+  "name": "禁欲カウンター｜今日で何日目？ | RE:GENESIS Phoenix",
+  "description": "開始日から今日で何日目か、次の目標まであと何日かをWebで無料計算。登録不要。禁欲や習慣の記録を続けるコツも紹介します。",
   "inLanguage": "ja",
   "isPartOf": {
     "@type": "WebSite",
@@ -57,12 +57,14 @@
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "禁欲日数の記録を続けるコツ",
+        "name": "禁欲カウンター｜今日で何日目？",
         "item": "https://fenworkssupport-rgb.github.io/guides/streak/"
       }
     ]
   }
 }</script>
+<link rel="stylesheet" href="/start.css">
+<script defer src="/habits.js"></script>
 </head>
 <body>
 <header><nav class="shell" aria-label="メインメニュー">
@@ -72,7 +74,15 @@
 </nav></header>
 <main>
 <div class="shell"><article><a href="/#guides">← 使い方一覧</a>
-<h1>禁欲日数の記録を続けるコツ</h1><p>最初に「何を、いつから控えるか」をひとつ決めます。たとえば「今日から、就寝前に動画サイトを開かない」。同じ基準で、日数とその日の気持ちを記録してみましょう。</p>
+<h1>禁欲カウンター<br>今日で何日目？</h1><p>開始日を1日目として、今日までの日数と次の節目を計算します。登録は不要です。</p>
+<div class="tool streak" id="try-tool" hidden>
+<div class="inputs"><label>開始日<input type="date" id="start" autocomplete="off" required></label><button id="reset-tool" type="button">今日に戻す</button></div>
+<div class="reading" role="status" aria-atomic="true"><span class="tool-kicker">今日で</span><b id="answer"></b><progress id="milestone" aria-label="次の節目までの進み具合"></progress><p id="suggestion"></p></div>
+</div>
+<noscript><p>自動計算にはJavaScriptが必要です。下の例もご利用ください。</p></noscript>
+<p class="small">日付はこの端末内だけで計算します。サイトへの送信・保存やアプリへの引き継ぎはありません。</p>
+<div class="download"><div><b>明日も日数を見たいなら</b><p class="small">アプリなら日数が自動で進み、毎日の気持ちも記録できます。無料・アプリ内課金あり。</p><a class="store" href="https://apps.apple.com/jp/app/re-genesis-phoenix/id6838151033">App Storeで見る <span class="arrow" aria-hidden="true">↗</span></a></div><a class="scan" href="https://apps.apple.com/jp/app/re-genesis-phoenix/id6838151033"><img width="123" height="123" src="/images/store-ja.svg" alt="App StoreへのQRコード">iPhoneで読み取る</a></div>
+<h2>数え方の例</h2><p>1月1日から始めたら、1月3日は3日目。7日目の1月7日まであと4日です。ここでは端末のカレンダーに合わせて日付が変わると1日進みます。開始時刻からの経過時間やアプリ内のレベルとは別の目安です。</p><p>最初に「何を、いつから控えるか」をひとつ決めます。たとえば「今日から、就寝前に動画サイトを開かない」。同じ基準で、日数とその日の気持ちを記録してみましょう。</p>
 <h2>今日の記録をつける</h2>
 <figure class="shot"><img src="/images/ja-01-home.jpg" width="598" height="1300" alt="フェンと12日目のカウンター、チェックインとSOSのボタン"></figure>
 <ol><li>RE:GENESIS Phoenixのホームで、開始日からの経過時間と何日目かを確認します。</li>
@@ -83,8 +93,10 @@
 <p>「記録」で、衝動が強かった日と弱かった日のメモを見比べます。夜に集中していたら、次の週はスマホを寝室に持ち込まない日を作るなど、ひとつだけ試してみましょう。</p>
 <p>日数の節目は「マイルストーン」で確認できます。フェンの成長には日数に加えてチェックイン回数も必要です。日数を満たしても姿が変わらないときは、ホームの次のレベルまでの表示を見てください。</p>
 <h2>記録する前にひと息つきたいとき</h2><img class="scene" src="/images/fen-lake.jpg" width="1280" height="640" alt="" loading="lazy"><p>ホームの「SOS」をタップすると、呼吸タイマーが始まります。画面の合図を見ながら、自分のペースで深呼吸。終わったら、席を立ったり、スマホを別の部屋に置いたりしてみましょう。</p>
-<a class="store" href="https://apps.apple.com/jp/app/re-genesis-phoenix/id6838151033">App Store で見る <span class="arrow" aria-hidden="true">↗</span></a><p class="small">無料・アプリ内課金あり</p>
-<h2>あわせて読む</h2><a class="guide" href="/guides/dns/"><span><b>iPhone・iPadでサイトをブロックする方法</b><span class="small">DNSの登録、有効化、解除までの手順。</span></span><span class="arrow" aria-hidden="true">→</span></a>
+<h2>あわせて読む</h2>
+<a class="guide" href="/guides/night/"><span><b>寝る前のスマホをやめたい</b><span class="small">スマホを置く時刻を決めて、今夜の準備をする。</span></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="guide" href="/guides/dns/"><span><b>つい開くサイトをブロックしたい</b><span class="small">iPhone・iPadでDNSを設定する手順と注意点。</span></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="guide" href="/guides/pro/"><span><b>SNSで突然出てくる画像に備えたい</b><span class="small">監視モード Proの警告と、開発中のアプリ制限。</span></span><span class="arrow" aria-hidden="true">→</span></a>
 </article></div>
 </main>
 <footer id="support"><div class="shell">

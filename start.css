@@ -1,0 +1,64 @@
+/* Entry points for people looking to try the counter or plan their evening. */
+.hero .actions{gap:12px 22px;margin-top:24px}
+.hero .intro strong,.tool-kicker{color:var(--gold)}
+.try-link{font-weight:650;text-decoration-thickness:1px;text-underline-offset:6px}
+.hero .small{margin-top:12px}
+.hero .tease{font-size:14px;color:var(--soft);margin-top:14px}
+#guides{padding-block:clamp(30px,5vw,62px)}
+#guides .guide{padding:17px 0;gap:10px}
+#guides .guide b{margin-bottom:1px}
+#guides .guide span.small{display:block}
+#guides .guide:hover b{color:var(--gold)}
+#guides .guide:hover .arrow{transform:translateX(3px)}
+.download{display:flex;gap:20px;align-items:center;justify-content:space-between;border-block:1px solid #59452d;padding:24px 0;margin:28px 0;line-height:1.6}
+.download b{display:block;font-size:clamp(18px,2vw,22px)}
+.download p{margin:5px 0 0}
+.download .store{margin:14px 0 0}
+.scan{display:none}
+@media(min-width:960px) and (pointer:fine){
+ .scan{display:grid;justify-items:center;gap:7px;font-size:13px;color:var(--soft);text-decoration:none;min-width:132px;text-align:center}
+ .scan img{border-radius:7px}
+}
+@media(min-width:741px) and (max-width:1050px){
+ .hero .actions,.hero .tease,.hero .small{max-width:54%}
+}
+@media(max-width:740px){
+ .hero>img,.hero:after{height:min(63vw,340px)}
+ .hero .actions{margin-top:16px}
+ .hero .actions a{min-height:44px;display:inline-flex;align-items:center}
+ .hero .small{margin-top:4px}
+ .hero .tease{margin-top:10px}
+ #guides{gap:18px}
+ #guides h2{margin-bottom:6px}
+}
+.try-page{padding-top:28px}
+.try-page h1,:lang(en) .try-page h1{font-size:clamp(27px,4vw,42px);line-height:1.3;margin:20px 0 14px;letter-spacing:-.025em;text-wrap:pretty}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);align-items:center;gap:14px 30px;padding:clamp(18px,3vw,30px);border:1px solid #76532b;border-radius:22px;background:linear-gradient(118deg,#241c13 5%,#181512 65%);margin:22px 0 12px}
+.tool[hidden]{display:none}
+.tool label{display:block;font-weight:650;line-height:1.4}
+.tool input,.tool select{font:inherit;font-size:17px;display:block;margin:8px 0 12px;min-height:48px;min-width:0;max-width:100%;width:100%;background:#100e0d;color:var(--text);border:1px solid #88714e;padding:7px 10px;border-radius:10px;line-height:1.4;text-align:left}
+.tool input::-webkit-date-and-time-value{text-align:left}
+.tool button{cursor:pointer;border:0;border-radius:6px;background:none;color:var(--gold);padding:6px 0;text-decoration:underline;text-underline-offset:4px;font:inherit;font-size:14px;min-height:42px}
+.tool :focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.reading{border-left:1px solid #76532b;padding-left:30px;min-width:0}
+.reading .tool-kicker{font-weight:600;font-size:14px;display:block}
+.reading b{display:block;color:#ffe1a4;letter-spacing:-.035em;font-size:clamp(38px,5vw,56px);line-height:1.2;font-variant-numeric:tabular-nums;margin:5px 0}
+.reading p{color:var(--text);font-size:15px;line-height:1.55;margin:7px 0 0}
+.reading progress{width:100%;height:9px;accent-color:#ffca6c;border:none;background:#584632;border-radius:10px;overflow:hidden}
+.reading progress::-webkit-progress-bar{background:#584632}
+.reading progress::-webkit-progress-value{background:#ffca6c}
+.try-page .download{margin-top:22px;border-bottom:0;padding-bottom:0}
+.try-page .download + h2{margin-top:26px}
+@media(max-width:620px){
+ .try-page{padding-top:18px}
+ .tool{grid-template-columns:1fr;margin-top:16px;gap:10px}
+ .inputs{display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+ .inputs label{flex:1 1 135px;min-width:0;font-size:15px}
+ .inputs select,.inputs input{margin-bottom:0}
+ .inputs button{min-height:48px}
+ .tool.night .inputs button{min-height:32px}
+ .reading{padding:14px 0 0;border:0;border-top:1px solid #76532b}
+ .reading p{margin:4px 0}
+ .reading b{font-size:36px}
+ .download{padding-top:18px}
+}
