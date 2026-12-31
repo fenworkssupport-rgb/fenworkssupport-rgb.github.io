@@ -1,0 +1,34 @@
+/* English type and line breaks for the shared first-step layout. */
+:root{--font:"Helvetica Neue",Arial,sans-serif}
+body{line-break:auto;overflow-wrap:normal;line-height:1.58}
+h1,h2,h3,#target,legend{font-feature-settings:normal;letter-spacing:-.035em;line-height:1.1}
+.hero h1{font-size:min(6.46vw,94px);letter-spacing:-.036em;line-height:1.02}
+h3,legend{line-height:1.2;letter-spacing:-.02em}
+.lead{max-width:27em;line-height:1.55;letter-spacing:0;text-wrap:pretty}
+.lead strong{margin-inline:0}
+.declaration{max-width:44em;line-height:1.6}
+.choices span{text-align:center;letter-spacing:-.01em}
+#target{text-wrap:balance;line-height:1.16}
+#target strong{white-space:nowrap}
+#decision,.memo,.tools h3+p,.faq p{line-height:1.6}
+#decision{min-height:3.2em}
+#reset h2{font-size:clamp(47px,5.25vw,78px);letter-spacing:-.04em;line-height:1.02}
+#reset p:first-child{margin-left:0;letter-spacing:-.02em}
+#first h2{letter-spacing:-.045em}
+@media(max-width:940px){
+ .days span{font-size:15px}
+ .days{gap:6px}
+ .lead{max-width:94%}
+}
+@media(max-width:665px){
+ .hero h1{font-size:clamp(39px,12.65vw,76px)}
+ .lead{max-width:26em;font-size:clamp(15px,3.93vw,18px)}
+ .days span{font-size:clamp(13px,3.9vw,17px)}
+ .footlinks{gap:14px 22px}
+}
+@media(max-width:359px){
+ .brand{font-size:14px}
+ .navcta{gap:6px;padding-inline:10px;font-size:12px}
+ .days{gap:4px}
+ .days span{font-size:12px}
+}
