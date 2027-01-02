@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>監視モード Proとアプリ制限の仕組み | RE:GENESIS Phoenix</title>
-<meta name="description" content="画面共有で画像を判定する監視モード Proの使い方。開発中のアプリ制限との連動やクールダウンの時間、解除条件も紹介します。">
+<meta name="description" content="監視モード Pro（Premium）で画面共有を始め、画像の検知時にアプリを一時制限する方法。無料の手動制限との違い、制限時間や解除の条件を説明します。">
 <link rel="canonical" href="https://fenworkssupport-rgb.github.io/guides/pro/">
 <link rel="alternate" hreflang="ja" href="https://fenworkssupport-rgb.github.io/guides/pro/">
 <link rel="alternate" hreflang="en" href="https://fenworkssupport-rgb.github.io/en/guides/pro/">
@@ -18,7 +18,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta property="og:url" content="https://fenworkssupport-rgb.github.io/guides/pro/">
 <meta property="og:title" content="監視モード Proとアプリ制限の仕組み | RE:GENESIS Phoenix">
-<meta property="og:description" content="画面共有で画像を判定する監視モード Proの使い方。開発中のアプリ制限との連動やクールダウンの時間、解除条件も紹介します。">
+<meta property="og:description" content="監視モード Pro（Premium）で画面共有を始め、画像の検知時にアプリを一時制限する方法。無料の手動制限との違い、制限時間や解除の条件を説明します。">
 <meta property="og:image" content="https://fenworkssupport-rgb.github.io/images/fen-lookout.jpg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
@@ -30,7 +30,7 @@
   "@type": "WebPage",
   "url": "https://fenworkssupport-rgb.github.io/guides/pro/",
   "name": "監視モード Proとアプリ制限の仕組み | RE:GENESIS Phoenix",
-  "description": "画面共有で画像を判定する監視モード Proの使い方。開発中のアプリ制限との連動やクールダウンの時間、解除条件も紹介します。",
+  "description": "監視モード Pro（Premium）で画面共有を始め、画像の検知時にアプリを一時制限する方法。無料の手動制限との違い、制限時間や解除の条件を説明します。",
   "inLanguage": "ja",
   "isPartOf": {
     "@type": "WebSite",
@@ -65,7 +65,7 @@
   "hasPart": {
     "@type": "VideoObject",
     "name": "設定ガイドを通して見る | RE:GENESIS Phoenix",
-    "description": "監視を始める手順と、制限するアプリの選び方をそれぞれ30秒で紹介します。 開発版の画面と図解を使用しています。連動機能は配信版1.1.2ではご利用いただけません。",
+    "description": "監視を始める手順と、制限するアプリの選び方をそれぞれ30秒で紹介します。 動画は開発版で撮影しました。配信版1.2.0では検知後に監視が止まり、再開が必要です。検知画像の確認は開発版限定です。",
     "thumbnailUrl": "https://fenworkssupport-rgb.github.io/videos/ja-iPhone-Setup.jpg",
     "contentUrl": "https://fenworkssupport-rgb.github.io/videos/ja-iPhone-Setup.mp4",
     "uploadDate": "2026-12-29",
@@ -84,12 +84,12 @@
 <a class="lang" href="/en/guides/pro/" lang="en">English</a></div>
 </nav></header>
 <main>
-<div class="shell"><article><a href="/#guides">← 使い方一覧</a><h1>監視モード Proとアプリ制限の仕組み</h1><p>特定のサイトにアクセスしたくないときは、DNSブロックを使います。SNSのタイムラインなど、同じサイト内で思いがけず目に入る画像に備えたいときは、監視モード Proで警告を受け取れます。</p>
-<div class="download"><div><b>RE:GENESIS Phoenixを使う</b><p class="small">ダウンロードは無料です。配信版1.1.2の監視モード ProはPremiumで利用できます。</p><a class="store" href="https://apps.apple.com/jp/app/re-genesis-phoenix/id6838151033">App Storeで見る <span class="arrow" aria-hidden="true">↗</span></a></div><a class="scan" href="https://apps.apple.com/jp/app/re-genesis-phoenix/id6838151033"><img width="123" height="123" src="/images/store-ja.svg" alt="App StoreへのQRコード">iPhoneで読み取る</a></div>
+<div class="shell"><article><a href="/#guides">← 使い方一覧</a><h1>監視モード Proとアプリ制限の仕組み</h1><p>寝る前にSNSを開かないようにするなら、無料の手動制限でアプリを選べます。SNSを使いながら、対象の画像が流れてきたときにいったん離れたいなら、監視モード Proとアプリ制限を連動させてください。</p>
+<div class="download"><div><b>RE:GENESIS Phoenixを使う</b><p class="small">監視モード Proの警告とアプリ制限の連動は、どちらもPremiumの機能です。</p><a class="store" href="https://apps.apple.com/jp/app/re-genesis-phoenix/id6838151033">App Storeで見る <span class="arrow" aria-hidden="true">↗</span></a></div><a class="scan" href="https://apps.apple.com/jp/app/re-genesis-phoenix/id6838151033"><img width="123" height="123" src="/images/store-ja.svg" alt="App StoreへのQRコード">iPhoneで読み取る</a></div>
 <section class="watch" id="videos" data-device="iPhone" aria-labelledby="watch-title">
 <div class="watch-grid">
 <div class="watch-menu">
-<p class="kicker">動画ガイド</p>
+<p class="kicker">動画ガイド（開発版）</p>
 <h2 class="watch-heading" id="watch-title">動画でわかる初期設定</h2>
 <p class="watch-note" aria-live="polite">監視を始める手順と、制限するアプリの選び方をそれぞれ30秒で紹介します。</p>
 <div class="watch-dev" role="group" aria-label="動画の端末" hidden>
@@ -100,7 +100,7 @@
 <a class="watch-item" data-title="動画でわかる初期設定" data-note="監視を始める手順と、制限するアプリの選び方をそれぞれ30秒で紹介します。" href="/videos/ja-iPhone-Setup.mp4" aria-current="true"><span>設定ガイドを通して見る</span><time datetime="PT60S">1:00</time></a>
 <a class="watch-item" data-title="監視モード Pro を始める" data-note="判定感度を選び、警告のみで監視を始めます。画面共有を許可し、監視中の表示を確認します。" href="/videos/ja-iPhone-Monitor.mp4"><span>監視モード Pro の設定</span><time datetime="PT30S">0:30</time></a>
 <a class="watch-item" data-title="監視とアプリ制限を連動" data-note="スクリーンタイムの利用を許可し、制限するアプリを2つ選んで監視と連動させる例です。" href="/videos/ja-iPhone-Link.mp4"><span>アプリ制限との連動</span><time datetime="PT30S">0:30</time></a>
-<a class="watch-item" data-title="検知したら、どうなる？" data-note="警告からアプリの一時制限、ぼかした判定画像の確認までを20秒で紹介します。" href="/videos/ja-iPhone-Demo.mp4"><span>検知から結果の確認まで</span><time datetime="PT20S">0:20</time></a>
+<a class="watch-item" data-title="検知したら、どうなる？" data-note="警告からアプリの一時制限までを紹介します。最後のぼかし画像は開発版のプレビューです。" href="/videos/ja-iPhone-Demo.mp4"><span>検知から結果の確認まで</span><time datetime="PT20S">0:20</time></a>
 </div>
 </div>
 <div class="watch-media">
@@ -111,27 +111,28 @@
 <a class="watch-open" href="/videos/ja-iPhone-Setup.mp4" target="_blank" rel="noopener">動画を別のタブで開く ↗</a>
 </div>
 </div>
-<p class="watch-extra">開発版の画面と図解を使用しています。連動機能は配信版1.1.2ではご利用いただけません。</p>
+<p class="watch-extra">動画は開発版で撮影しました。配信版1.2.0では検知後に監視が止まり、再開が必要です。検知画像の確認は開発版限定です。</p>
 <noscript><p>iPad　<a href="/videos/ja-iPad-Setup.mp4">設定ガイドを通して見る</a> · <a href="/videos/ja-iPad-Monitor.mp4">監視モード Pro の設定</a> · <a href="/videos/ja-iPad-Link.mp4">アプリ制限との連動</a> · <a href="/videos/ja-iPad-Demo.mp4">検知から結果の確認まで</a></p></noscript>
 </section>
 <h2>監視モード Proを始める</h2>
-<p>配信版1.1.2ではPremiumの機能です。</p>
-<ol><li>必要に応じて、端末の「設定」から「センシティブなコンテンツの警告」をオンにします。</li><li>RE:GENESISの「設定」で「監視モード Pro」を開き、警告を受け取れるように通知を許可します。</li><li>開始ボタンを押して、端末の画面共有を開始します。画面の画像は端末内で判定されます。画面ロックなどで共有が終了した場合は、再開操作が必要です。</li></ol>
-<h2>検知したら、アプリを一時的に止める</h2>
-<aside><strong>開発版のプレビュー</strong><p>ここからは開発中の連動機能です。配信版1.1.2では利用できません。画面や設定は変更されることがあります。</p></aside>
-<p>監視モード Proで「アプリ制限と連動」を選び、スクリーンタイムへのアクセスを許可して対象を決めます。「選んだアプリを制限」と「許可したアプリ以外を制限」の2通りです。後者では、連絡や認証に必要なアプリを事前に許可してください。</p>
-<h2>どのアプリが、どのくらい止まる？</h2>
-<p>たとえばSNSとブラウザを連動対象にした場合、SNSの画面で検知しても両方が制限対象です。保護範囲内にある連動対象全体に、原則10秒間の制限がかかります。検知後も監視は続きます。</p>
-<p>クールダウンがオンの場合、30分以内に検知が続くと、3回目で5分、5回目で15分、8回目で60分に延長します。制限の解除には、時間の経過と監視中の安全判定が必要です。</p>
-<p>連動中に画面共有を止めると、保護範囲内では対象アプリが制限されます。警告だけ受け取りたいときは「警告のみ」を選んでください。</p>
-<h2 id="detection">検知した範囲を確認する</h2>
-<p>開発版で「検知画像を保存」をオンにすると、直近の検知結果をぼかした状態で確認できます。黄色い枠はAIが判定した範囲を示します。枠の中のどの部分が検知のきっかけになったかまでは分かりません。</p>
+<p>配信版1.2.0の手順です。警告だけでよければ、アプリを連動させずに監視を始められます。</p>
+<ol><li>端末の設定で「センシティブなコンテンツの警告」をオンにします。</li><li>RE:GENESISの「設定」から「監視モード Pro」を開き、通知を許可します。判定感度は「標準」と「厳しめ」から選べます。まずは初期設定の「標準」で試してください。</li><li>「監視を開始する」をタップして画面共有を開始します。画像の判定は端末内で行います。</li></ol>
+<h2>検知に合わせてアプリも制限する</h2>
+<aside><strong>連動を始める前に</strong><p>保護範囲内では、連動を始めた時点で対象アプリに制限がかかります。電話やメッセージ、認証などで必要なアプリは、使えるようにしておいてください。</p></aside>
+<ol><li>アプリの「設定」で「アプリ制限と自宅保護」を開き、スクリーンタイムへのアクセスを許可します。</li><li>「選んだアプリを制限」または「許可したアプリ以外を制限」で対象を決め、監視モード Proとの連動を開始します。</li><li>連動の設定だけでは画面共有は始まりません。「監視モード Pro」で監視を始め、安全と判定されると連動による制限が解除されます。</li></ol>
+<h2>警告が出たら、どうすればいい？</h2>
+<p><strong>1.2.0では、検知すると監視が停止します。</strong> たとえばSNSとブラウザを連動させていると、保護範囲内ではどちらにも制限がかかります。自分で画面共有を停止した場合も同じです。</p>
+<p>RE:GENESISを開き、「監視を再開する」から画面共有を再開してください。監視中に安全と判定されると、連動による制限が解除されます。</p>
+<p>クールダウンをオンにすると、保護範囲内での検知を直近30分間で数えます。制限時間は3回目で5分、5回目で15分、8回目で60分です。クールダウン中は監視を再開しても制限が続き、時間が過ぎた後、次の安全判定で解除されます。</p>
+<p>無料で設定した手動制限は、監視を再開しても解除されません。「アプリ制限と自宅保護」で手動解除してください。</p>
+<h2 id="detection">開発版限定・検知画像の確認</h2>
+<p>この画面は配信版1.2.0にはありません。開発版で「検知画像を保存」をオンにすると、検知から最長2分間、直近の画像を確認できます。長押ししている間だけ、ぼかしが外れます。黄色い枠はAIが判定した範囲です。枠の中のどの部分が検知のきっかけになったかまでは分かりません。</p>
 <div class="review-pair">
 <figure><a href="/images/ja-review-iphone.jpg"><img loading="lazy" width="660" height="1434" src="/images/ja-review-iphone.jpg" alt="iPhoneの検知結果。ぼかした画面の中央に黄色い判定枠"><span>iPhoneの画像を拡大 <span aria-hidden="true">↗</span></span></a></figure>
 <figure><a href="/images/ja-review-ipad.jpg"><img loading="lazy" width="1032" height="1376" src="/images/ja-review-ipad.jpg" alt="iPadの検知結果。ぼかした画面の中央に黄色い判定枠"><span>iPadの画像を拡大 <span aria-hidden="true">↗</span></span></a></figure>
 </div>
 <h2>判定の限界とプライバシー</h2>
-<p>画像が表示されてから判定するため、目に入る前にすべての画像を隠すことはできません。誤検知や見逃しもあります。開発版の「検知画像を保存」をオンにした場合、通知などを含む画面全体の縮小画像を端末内に1枚保存し、検知から2分後に自動削除します。</p>
+<p>画像が表示されてから判定するため、目に入る前にすべての画像を隠すことはできません。誤検知や見逃しもあります。開発版の「検知画像を保存」をオンにした場合、通知などを含む画面全体の縮小画像を端末内に1枚だけ保存します。</p>
  <a class="store" href="https://apps.apple.com/jp/app/re-genesis-phoenix/id6838151033">App Store で見る <span class="arrow" aria-hidden="true">↗</span></a><p class="small">無料・アプリ内課金あり</p>
 <h2>あわせて読む</h2>
 <a class="guide" href="/first-step/"><span><b>SNSの画像がきっかけになるときは？</b><span class="small">気になる画像を見た瞬間にどう動くか、先に決めておきましょう。</span></span><span class="arrow" aria-hidden="true">→</span></a>
